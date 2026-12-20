@@ -54,3 +54,6 @@ h2{font-size:clamp(2rem,3vw,3.1rem);line-height:1.15}
 .nav-icon{width:21px;height:21px;flex-shrink:0}
 .nav [data-quote]{gap:8px}.whatsapp-link{display:inline-flex;align-items:center;gap:5px}.whatsapp-link svg{width:23px;height:23px}
 @media(prefers-reduced-motion:reduce){.hero-copy:before{animation:none}}
+.language-picker select{font:inherit;font-size:13px;border:1px solid #cbd5df;border-radius:5px;background:white;color:#172c3f;padding:8px 5px;cursor:pointer;max-width:105px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:760px){.nav{gap:6px}.language-picker select{max-width:76px;font-size:11px;padding:6px 2px}.nav .brand small{display:none}.nav .brand strong{font-size:17px}.nav .mark{width:25px;height:27px}.nav .whatsapp-link{display:none}}
