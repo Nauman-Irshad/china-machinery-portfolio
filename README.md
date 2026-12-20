@@ -1,15 +1,17 @@
-# EastBridge Machinery (working name)
+# EastBridge Machinery
+Responsive B2B equipment catalog for a China-based pre-owned food processing machinery shop.
 
-Responsive static B2B portfolio for a China-based pre-owned food-processing equipment shop. Includes all seven supplied technical reference images, a searchable and filterable catalog, machine detail dialogs, a persistent quote shortlist, destination selector and downloadable quotation requests.
+## Features
+- Equipment categories, searchable and sortable seven-machine catalog, shareable technical detail links.
+- Suggested production-line equipment combinations.
+- Quote shortlist saved locally and product-specific price/video requests.
+- Regional destination enquiries, condition/inspection guidance and export planning.
+- Responsive, accessible layout; no external JavaScript dependencies.
 
-## Preview
-Open `index.html` or run `python3 -m http.server 8000` in this folder and visit http://localhost:8000.
+## Configuration
+Edit `window.COMPANY` in `catalog.js` with the official company name, email, international WhatsApp number and WeChat ID. Technical drawings are references, not condition photos. Confirm the actual machine's specs, model, voltage, condition, price and stock before publication. Replace or supplement drawings with actual photos and verified operating videos when supplied.
 
-## Configure before going live
-- Edit `window.COMPANY` in `catalog.js` with the registered business brand and authorized business email, WhatsApp number (international digits only) and/or WeChat ID.
-- Replace technical reference illustrations with verified current machine photos, or keep them as clearly marked supplementary illustrations.
-- Verify all dimensions, model numbers, capacity, voltage, condition, quantity, price and shipping terms with the physical seller; inconsistent dimensions from source drawings are not advertised as confirmed.
-- The quotation form runs in the browser. It prepares text for copy/download or opens an authorized contact method when configured. It does not send information to any server or claim an enquiry was submitted.
+The quote form prepares text locally and enables copy/download. It opens WhatsApp or email only if a real business contact has been configured. It does not send to an external backend.
 
-## GitHub Pages
-Create a new repository, push this folder's contents to the `main` branch, then in Settings → Pages choose Deploy from a branch, `main`, `/ (root)`, and Save. The site is dependency-free and uses relative image and script paths. Only publish images and business contact information that you have permission to share.
+## Preview/deploy
+Run `python3 -m http.server 8000` in this directory. GitHub Pages publishes this dependency-free site from main / root (when enabled).
