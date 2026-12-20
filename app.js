@@ -53,3 +53,9 @@ applyPhotos();render();
 if(location.hash.startsWith('#machine-'))showDetails(location.hash.slice(9));
 
 const params=new URLSearchParams(location.search);if(grid&&params.has('category'))selectCategory(params.get('category'));if(grid&&params.has('items')){solution=params.get('items').split(',');render()}
+// Direct links from the video library can preselect a machine for quotation.
+if(location.pathname.endsWith('quote.html')){
+ const machine=params.get('machine');
+ if(items.some(p=>p.id===machine)){selected.add(machine);save()}
+ if(params.get('video')==='1'){form.elements.video.checked=true;openQuote()}
+}
