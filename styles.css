@@ -46,3 +46,11 @@ h2{font-size:clamp(2rem,3vw,3.1rem);line-height:1.15}
 .category-card strong{font-size:17px}
 .category-card small{font-size:12px;margin-top:4px}
 @media(max-width:760px){.category-card{padding:8px;gap:8px}.category-card img{height:115px}.category-card strong{font-size:14px}.category-card small{font-size:11px}}
+
+/* Quiet animated grid behind the homepage introduction */
+.hero-copy{position:relative;isolation:isolate}
+.hero-copy:before{content:"";position:absolute;z-index:-1;inset:-25px -18px;pointer-events:none;background-image:linear-gradient(#8ba9c21a 1px,transparent 1px),linear-gradient(90deg,#8ba9c21a 1px,transparent 1px);background-size:38px 38px;mask-image:radial-gradient(ellipse at 40% 45%,#000 10%,transparent 73%);animation:hero-grid-drift 18s linear infinite}
+@keyframes hero-grid-drift{to{background-position:38px 38px}}
+.nav-icon{width:21px;height:21px;flex-shrink:0}
+.nav [data-quote]{gap:8px}.whatsapp-link{display:inline-flex;align-items:center;gap:5px}.whatsapp-link svg{width:23px;height:23px}
+@media(prefers-reduced-motion:reduce){.hero-copy:before{animation:none}}
